@@ -3,7 +3,7 @@
 === Acerca de Isaac Penington
 
 Isaac Penington (1616-1679) era el hijo mayor de un bien
-conocido político Inglés y un Congregacionalista Puritano.
+conocido político inglés y un congregacionalista puritano.
 Fue criado en una familia rica e influyente,
 y "`cultivado y pulido con una buena y amplia educación.`"^
 footnote:[Tomado del testimonio de Thomas Ellwood con respecto a Isaac Penington.
@@ -28,7 +28,7 @@ Isaac Penington vivió en una época de turbulencia política,
 social y religiosa inigualable en Inglaterra.
 En los treinta años durante los cuales Penington escribió sus cartas y documentos,
 Inglaterra experimentó una guerra civil, el juicio y la ejecución del rey Carlos I,
-el turbulento reinado de Oliver Cromwell seguida del sangriento regreso de Carlos II,
+el turbulento reinado de Oliver Cromwell seguido del sangriento regreso de Carlos II,
 la terrible Peste de 1665 y el Gran Incendio de Londres en 1666,
 después de lo cual los franceses se unieron a Holanda en guerra contra Inglaterra.
 En medio de estos atribulados tiempos,
@@ -50,7 +50,7 @@ en línea en varios formatos digitales) fue impresa en 1863.
 En la década de 1990,
 Quaker Heritage Press transcribió y reimprimió la edición de 1863
 de sus obras completas en cuatro volúmenes de tapa dura,
-la cuales se pueden comprar a través de su sitio web en www.qhpress.org.
+los cuales se pueden comprar a través de su sitio web en www.qhpress.org.
 Aunque el lenguaje es un poco más arcaico y la puntuación más complicada,
 recomiendo fuertemente estos cuatro volúmenes para el estudiante serio de Penington.
 
@@ -101,4 +101,4 @@ gratuita de esta y otras publicaciones.
 Jason R. Henderson
 
 [.signed-section-context-close]
-Septiembre, 2014
+Septiembre de 2014
